@@ -1,0 +1,26 @@
+<!-- after clicking on button the text in new colour will be shown in different colour -->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Button Example</title>
+    </head>
+    <body><style>
+            background-color: pink;
+        </style>
+        <h2>Change Text Color on Button Click</h2><br><br>
+        <p id="text">This is sample text written in HTML.</p><br><br>
+        <button onclick="changeColor()">Button for Change Color</button>
+
+        <style>
+            button:hover {
+                background-color: lightblue;
+            }
+        </style>
+        <script>
+            function changeColor() {
+                document.getElementById("text").style.color = "green";
+                document.getElementById("text").style.backgroundColor = "yellow";
+            }
+        </script>
+    </body>
+</html>

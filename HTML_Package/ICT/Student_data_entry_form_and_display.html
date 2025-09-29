@@ -1,0 +1,53 @@
+<!--student data entry form and show result after putting data-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Data Entry Form</title>
+</head>
+<body>
+    <h2>Student Data Entry Form</h2>
+    <form>
+        <label for="stdID">ID:</label>
+        <input type="text" id="stdID" name="stdID" required><br><br>
+
+        <label for="student_name">student Name:</label>
+        <input type="text" id="student_name" name="student_name" required><br><br>
+
+        <label for="Dob">Date of Birth:</label>
+        <input type="date" id="Dob" name="Dob" required><br><br>
+
+        <label for="section">Section:</label>
+        <input type="text" id="section" name="section"><br><br>
+
+        <label for="resume">Resume (PDF):</label>
+        <input type="file" id="resume" name="resume" accept=".pdf"><br><br>
+        
+        <button type="button" onclick="showData()">Show Data</button>
+        
+        <!-- Display the data entered by user -->
+        <h3>Entered Data:</h3>
+        <div id="output"></div>
+        <script>
+            function showData(){
+            //the fuction will show when butten ware press
+            var stdID=document.getElementById("stdID").value;
+            var student_name=document.getElementById("student_name").value;
+            var Dob=document.getElementById("Dob").value;
+            var section=document.getElementById("section").value;
+            var resume=document.getElementById("resume").value;
+
+            // display the data entered by user
+            var outputDiv = document.getElementById("output");
+            outputDiv.innerHTML =
+            "<strong>stdID:</strong> " + stdID + "<br>" +
+            "<strong>Student Name:</strong> " + student_name + "<br>" +
+            "<strong>Date of Birth:</strong> " + Dob + "<br>" +
+            "<strong>Section:</strong> " + section + "<br>" +
+            "<strong>Resume file:</strong> " + (resume ? resume : "No file uploaded");
+            }
+
+            
+        </script>
+    </form>  
+
+</html>

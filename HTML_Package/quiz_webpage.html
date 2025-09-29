@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Basic Quiz</title>
+    <style>
+        body { background: #f0f0f0; font-family: Arial, sans-serif; padding: 20px; }
+        .quiz-box { background: #fff; padding: 16px; border-radius: 8px; max-width: 350px; margin: auto; }
+        .question { margin-bottom: 16px; }
+        #submit-btn { padding: 8px 16px; background: #007bff; color: #fff; border: none; border-radius: 4px; cursor: pointer; }
+        #submit-btn:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="quiz-box">
+        <form id="quiz-form">
+            <div class="question">
+                <p>1. Capital of France?</p>
+                <input type="radio" name="q1"> Berlin<br>
+                <input type="radio" name="q1"> Madrid<br>
+                <input type="radio" name="q1"> Paris<br>
+                <input type="radio" name="q1"> Rome
+            </div>
+            <div class="question">
+                <p>2. What is 2 + 2?</p>
+                <input type="radio" name="q2"> 3<br>
+                <input type="radio" name="q2"> 4<br>
+                <input type="radio" name="q2"> 5<br>
+                <input type="radio" name="q2"> 6
+            </div>
+            <button type="submit" id="submit-btn">Submit</button>
+        </form>
+    </div>
+    <script>
+        document.getElementById('quiz-form').onsubmit = function(e) {
+            e.preventDefault();
+            alert("Thank you for attempting the quiz.");
+        }
