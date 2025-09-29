@@ -1,0 +1,49 @@
+<!--
+This is a Dom (document Object Model) file for displaying the selection course statement for students.
+this like a map or tree structure of the web page.
+when browser loads the web page, it creates a DOM of the page.
+The DOM represents the document as nodes and objects.
+This allows programming languages to interact with the page content, structure, and styles.
+it represents the page so that programs can change the document structure, style, and content.
+The DOM is a standard object model and programming interface for HTML.
+
+how java script use dom
+1. Accessing Elements: JavaScript can access and manipulate HTML elements using methods like getElementById, getElementsByClassName, querySelector, etc.
+2. Modifying Content: JavaScript can change the content of HTML elements using properties like inner    
+3. Changing Styles: JavaScript can modify the CSS styles of elements using the style property.
+4. Creating and Removing Elements: JavaScript can create new HTML elements and add them to the DOM or remove existing elements.HTML
+
+
+key use of DOM
+1. Dynamic Content: DOM allows web pages to be dynamic and interactive by enabling JavaScript to modify the content and structure of the page in response to user actions or other events.
+2. Event Handling: DOM provides a way to handle user interactions through events (like clicks, form submissions, etc.), allowing developers to create responsive web applications.
+3. Cross-Browser Compatibility: The DOM is a standard, which means that it provides a consistent way to interact with web pages across different browsers.
+4. Structured Representation: The DOM represents the document in a structured way, making it easier to navigate and manipulate the elements programmatically.
+
+aspect html(source code ) DOM(browser representation)
+defination: markup language for creating web pages.  representation of a web page that allows programming languages to interact with the page content, structure, and styles.
+structure: consists of elements, tags, attributes, and text.  consists of nodes and objects
+formats: HTML5 is the latest version of HTML.  DOM Level 3 is the latest version of the DOM standard.
+edited By: web developers using text editors or IDEs.  manipulated by programming languages like JavaScript.HTML, textContent, etc.
+when created: writtern by developers.  created by the browser when a web page is loaded.
+effected of change:save + reload to see changes; changes are immediate and dynamic.
+
+-->
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Simple dom Example</title>
+
+    </head>
+    <body>
+        <h1 id="MyHeading">Hello Student</h1>
+        <button onclick="changeText()">Click Me</button>
+        <script>
+            function changeText(){
+                var heading=document.getElementById("MyHeading");
+                heading.innerText="you change me using dom";
+                
+            }
+        </script>
+    </body>
+</html>

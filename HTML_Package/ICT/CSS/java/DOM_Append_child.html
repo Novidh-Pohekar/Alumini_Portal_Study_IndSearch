@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>DOM Append Child Example</title>
+    </head>
+    <body>
+        <h1>Hello Student Dom example</h1>
+        <button onclick="addParagraph()">Add Paragraph</button>
+        <div id ="container"></div>
+        <script>
+            function addParagraph(){
+                var p=document.createElement("p");
+                p.innerText="This is a new paragraph added using DOM.";
+                document.getElementById("container").appendChild(p);
+            }
+        </script>
+    </body>
+</html>
